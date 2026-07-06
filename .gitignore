@@ -3,3 +3,5 @@ apify_raw.json
 __pycache__/
 .apify_token
 HANDOFF.md
+.apify_tokens
+.apify_tokens
